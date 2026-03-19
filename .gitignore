@@ -1,0 +1,22 @@
+# Data & Logs
+data/
+logs/
+*.csv
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+env/
+venv/
+ENV/
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
